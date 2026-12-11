@@ -5,6 +5,12 @@
 这是一个 `SKILL.md` 形态的 Agent Skill（适配 WorkBuddy，以及任何能读 `SKILL.md` 的 agent 工具）。
 它的核心不是"会调模型"，而是**把踩过的坑写成流程**——让下一次不用再返工。
 
+<p align="center">
+  <img src="assets/sponsor-alipay.png" width="170" alt="支付宝收款码">
+</p>
+
+<p align="center"><sub>☕ 项目免费开源。如果它帮你省下了返工的时间 —— 扫码打赏，金额随意</sub></p>
+
 ---
 
 ## 效果
